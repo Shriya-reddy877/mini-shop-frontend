@@ -1,0 +1,14 @@
+
+body {
+  background:"https://www.bing.com/images/search?view=detailV2&ccid=nhHwiBEm&id=FCED1E9A4FA7F37FD80F364529F18E78572A6430&thid=OIP.nhHwiBEmHSbXVjDGR9QXhAHaHa&mediaurl=https%3a%2f%2fimg.freepik.com%2fpremium-vector%2fonline-supermarket-seamless-pattern_111409-1010.jpg&exph=626&expw=626&q=background+images+for+e+commerce+app&FORM=IRPRST&ck=55271F52DDB4E2383BC4977E31F6184E&selectedIndex=0&itb=0&idpp=overlayview&ajaxhist=0&ajaxserp=0";
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+

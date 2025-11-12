@@ -1,0 +1,139 @@
+
+:root {
+  --bg-light: #f5f7fb;
+  --card-light: #ffffff;
+  --text-light: #222;
+
+  --bg-dark: #121212;
+  --card-dark: #1f1f1f;
+  --text-dark: #100808;
+
+  --accent: #007bff;
+}
+
+* { box-sizing: border-box; }
+body { 
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  transition: background-color .25s, color .25s;
+  background:
+    url("https://www.visiondesign.com/wp-content/uploads/hero-background-ecommerce-1.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+ }
+
+.light {
+  background-color: var(--bg-light);
+  color: var(--text-light);
+}
+.dark {
+  background-color: var(--bg-dark);
+  color: var(--text-dark);
+}
+
+nav {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px 20px;
+  background: var(--accent);
+  color: rgb(255, 255, 255);
+}
+
+nav .links a { color: white; margin: 0 10px; text-decoration:none; font-weight:600; }
+nav .brand { font-weight:700; }
+
+.container { padding:20px; max-width:1100px; margin: 20px auto; }
+
+.products {
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: var(--card-light);
+  color: var(--text-light);
+  padding: 14px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.06);
+  text-align:center;
+}
+
+.dark .card {
+  background: var(--card-dark);
+  color: var(--text-dark);
+  box-shadow: 0 4px 10px rgba(0,0,0,.25);
+}
+
+.card img { width:100%; border-radius:8px; height:140px; object-fit:cover; }
+
+button {
+  background: var(--accent);
+  color: hwb(0 100% 0%);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor:pointer;
+}
+
+.top-info { display:flex; justify-content:space-between; align-items:center; gap: 12px; flex-wrap:wrap; }
+.search { padding:8px; border-radius:8px; border:1px solid #ccc; min-width:220px; }
+
+.footer {
+  text-align:center; padding:16px; margin-top:40px; color:#0f0a0a;
+}
+ 
+.links a.active {
+  color: #03010f;
+  font-weight: 600;
+  border-bottom: 2px solid #080705;
+}   
+
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.form input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  min-width: 150px;
+}
+
+.form button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background: #0056b3;
+}
+
+.card button {
+  margin: 4px;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.card button:first-of-type {
+  background: #ffa500;
+  color: white;
+}
+
+.card button:last-of-type {
+  background: #dc3545;
+  color: white;
+}
