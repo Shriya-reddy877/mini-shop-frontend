@@ -1,0 +1,12 @@
+# Mini-Shop
+
+**Live Demo:** [https://mini-shop-frontend-gs87-git-main-sriyas-projects-6a78bf32.vercel.app](https://mini-shop-frontend-gs87-git-main-sriyas-projects-6a78bf32.vercel.app)
+
+## Technologies:
+- Frontend: React (Vite)
+- Backend: FastAPI
+- Deployment: Vercel & Render
+
+## Description:
+A simple e-commerce project to display products, fetch data from FastAPI backend, and manage a shopping cart.
+
